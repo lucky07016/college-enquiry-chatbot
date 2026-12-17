@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="Ask questions about college admissions, fees, examinations, departments, and facilities.">
+    <title>CampusConnect | College Enquiry</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="intro-panel" aria-label="About CampusConnect">
+        <div class="brand-mark" aria-hidden="true">C</div>
+        <p class="eyebrow">YOUR CAMPUS, MADE CLEAR</p>
+        <h1>Questions about college?<br><span>Start here.</span></h1>
+        <p class="intro-copy">Get quick guidance on admissions, fees, exams, departments, and campus facilities.</p>
+        <div class="topic-list" aria-label="Topics covered">
+          <span>Admissions</span><span>Fees</span><span>Examinations</span>
+          <span>Departments</span><span>Facilities</span>
+        </div>
+        <p class="fine-print">For official dates, fees, and eligibility, please verify details with the college office.</p>
+      </aside>
+
+      <section class="chat-card" aria-label="College enquiry chat">
+        <header class="chat-header">
+          <div class="assistant-avatar" aria-hidden="true">C</div>
+          <div class="assistant-details">
+            <h2>Campus Assistant</h2>
+            <p><span class="status-dot"></span> Online · usually replies instantly</p>
+          </div>
+          <span class="header-label">COLLEGE HELP</span>
+        </header>
+
+        <div class="chat-messages" id="messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="message-row">
+            <div class="assistant-avatar small" aria-hidden="true">C</div>
+            <div class="message-content">
+              <span class="message-author">Campus Assistant</span>
+              <div class="bubble assistant-bubble">
+                Hi there! I'm here to help with college enquiries. What would you like to know?
+              </div>
+              <span class="message-time">Just now</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="suggestions" id="suggestions" aria-label="Suggested questions">
+          <button type="button" class="suggestion-chip">How do I apply?</button>
+          <button type="button" class="suggestion-chip">Tell me about fees</button>
+          <button type="button" class="suggestion-chip">Where is the exam timetable?</button>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="question">Ask your question</label>
+          <input id="question" name="question" type="text" maxlength="500" placeholder="Type your question here..." autocomplete="off" required>
+          <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+            <span>Send</span><span aria-hidden="true">↗</span>
+          </button>
+        </form>
+        <p class="privacy-note">Please don't share personal or sensitive information.</p>
+      </section>
+    </main>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
